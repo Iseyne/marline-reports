@@ -16,9 +16,10 @@
 | [Презентации](presentations/README.md) | Слайды и материалы для выступления |
 | [Измерения](measurements/README.md) | Результаты до и после исправлений и исходные логи |
 
-Изменения в коде описаны в [PR #21 со сквозными тестами](https://github.com/SBC-avangard/marline/pull/21)
-и [PR #24 с документацией](https://github.com/SBC-avangard/marline/pull/24).
-Ссылка на PR с багфиксами будет добавлена после открытия драфта. Его ветка — `fix/bugfixes`.
+Изменения в коде представлены в [PR #21 со сквозными тестами](https://github.com/SBC-avangard/marline/pull/21),
+[PR #24 с документацией](https://github.com/SBC-avangard/marline/pull/24)
+и [PR #26 с исправлениями](https://github.com/SBC-avangard/marline/pull/26).
+
 
 ## Лицензия
 
