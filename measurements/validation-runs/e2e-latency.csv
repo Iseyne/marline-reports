@@ -1,0 +1,12 @@
+scenario,stage,duration_ms,samples,statistic
+Palantir — mixed corpus round-trip,palantir.scrub_total,40.045,20,mean
+Palantir — similar group deltas,palantir.scrub_total,38.941,4,mean
+Palantir — unrelated documents,palantir.scrub_total,53.458,4,mean
+SBC — edge-case round-trip,sbc.hashing,8.324,1,single
+SBC — edge-case round-trip,sbc.clustering,0.024,1,single
+SBC — edge-case round-trip,sbc.encoding,67.872,1,single
+SBC — edge-case round-trip,sbc.scrub_total,76.232,1,single
+SBC — full corpus round-trip,sbc.hashing,114.017,1,single
+SBC — full corpus round-trip,sbc.clustering,0.102,1,single
+SBC — full corpus round-trip,sbc.encoding,901.205,1,single
+SBC — full corpus round-trip,sbc.scrub_total,1015.336,1,single

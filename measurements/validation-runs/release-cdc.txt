@@ -1,0 +1,41 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /tmp/marline-measurements.TuyoqQ/fixed/marline/Cargo.toml
+workspace: /tmp/marline-measurements.TuyoqQ/fixed/Cargo.toml
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.14
+   Compiling cfg-if v1.0.5
+   Compiling cpufeatures v0.3.1
+   Compiling constant_time_eq v0.4.2
+   Compiling arrayvec v0.7.8
+   Compiling cc v1.5.1
+   Compiling blake3 v1.8.7
+   Compiling marline_cdc v0.0.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_cdc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 3.15s
+     Running unittests src/lib.rs (target/release/deps/marline_cdc-aaa2dabba99fbfd8)
+
+running 22 tests
+test fastcdc::tests::test_average_too_low - should panic ... ok
+test fastcdc::tests::test_cut_all_zeros ... ok
+test fastcdc::tests::test_masks ... ok
+test fastcdc::tests::test_stream_sekien_16k_chunks ... ok
+test fastcdc::tests::test_cut_sekien_16k_chunks_seed_666 ... ok
+test fastcdc::tests::test_maximum_too_low - should panic ... ok
+test fastcdc::tests::test_average_too_high - should panic ... ok
+test fastcdc::tests::test_minimum_too_low - should panic ... ok
+test fastcdc::tests::test_minimum_too_high - should panic ... ok
+test fastcdc::tests::test_maximum_too_high - should panic ... ok
+test fastcdc::tests::test_stream_sekien_16k_chunks_seed_666 ... ok
+test fastcdc::tests::test_error_fmt ... ok
+test fastcdc::tests::test_stream_rejects_minimum_below_range - should panic ... ok
+test fastcdc::tests::test_cut_sekien_32k_chunks ... ok
+test fastcdc::tests::test_stream_matches_in_memory_chunks_and_features ... ok
+test fastcdc::tests::test_cut_sekien_16k_nc_3 ... ok
+test fastcdc::tests::test_iter_sekien_16k_chunks ... ok
+test fastcdc::tests::test_cut_sekien_64k_chunks ... ok
+test fastcdc::tests::test_cut_sekien_16k_nc_0 ... ok
+test fastcdc::tests::test_cut_sekien_16k_chunks ... ok
+test fastcdc::tests::test_collect_raw_features_matches_single_pass ... ok
+test fastcdc::tests::test_stream_features_match_slice_and_two_pass ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

@@ -1,0 +1,302 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /tmp/marline-measurements.TuyoqQ/fixed/marline/Cargo.toml
+workspace: /tmp/marline-measurements.TuyoqQ/fixed/Cargo.toml
+   Compiling zerocopy v0.8.59
+   Compiling serde_core v1.0.229
+   Compiling memchr v2.8.3
+   Compiling either v1.18.0
+   Compiling serde v1.0.229
+   Compiling syn v2.0.119
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.151
+   Compiling rustix v1.1.5
+   Compiling bzip2-sys v0.1.13+1.0.8
+   Compiling plotters-backend v0.3.7
+   Compiling bitflags v2.13.2
+   Compiling regex-syntax v0.8.11
+   Compiling ciborium-io v0.2.2
+   Compiling linux-raw-sys v0.12.1
+   Compiling cast v0.3.0
+   Compiling same-file v1.0.6
+   Compiling is-terminal v0.4.17
+   Compiling filetime v0.2.29
+   Compiling anes v0.1.6
+   Compiling once_cell v1.21.4
+   Compiling oorandom v11.1.5
+   Compiling walkdir v2.5.0
+   Compiling marline_cdc v0.0.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_cdc)
+   Compiling plotters-svg v0.3.7
+   Compiling rayon v1.12.0
+   Compiling itertools v0.10.5
+   Compiling bzip2 v0.5.2
+   Compiling plotters v0.3.7
+   Compiling csv-core v0.1.13
+   Compiling regex-automata v0.4.18
+   Compiling criterion-plot v0.5.0
+   Compiling xattr v1.6.1
+   Compiling tar v0.4.46
+   Compiling zerocopy-derive v0.8.59
+   Compiling csv v1.4.0
+   Compiling regex v1.13.1
+   Compiling tinytemplate v1.2.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling half v2.7.1
+   Compiling ciborium-ll v0.2.2
+   Compiling rand_chacha v0.3.1
+   Compiling ciborium v0.2.2
+   Compiling rand v0.8.8
+   Compiling criterion v0.5.1
+   Compiling rand_distr v0.4.3
+   Compiling cdc-chunkers v0.1.3
+   Compiling chunkfs v0.1.4 (https://github.com/Piletskii-Oleg/chunkfs.git#51956588)
+   Compiling marline_delta v0.0.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_delta)
+   Compiling marline_sketcher v0.1.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_sketcher)
+   Compiling marline_scrub v0.0.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_scrub)
+   Compiling marline_palantir v0.0.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_palantir)
+   Compiling marline_index v0.1.0 (/tmp/marline-measurements.TuyoqQ/fixed/marline_index)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 12.40s
+     Running unittests src/lib.rs (target/debug/deps/marline_cdc-2a6b1cbabb23b806)
+
+running 22 tests
+test fastcdc::tests::test_cut_all_zeros ... ok
+test fastcdc::tests::test_error_fmt ... ok
+test fastcdc::tests::test_average_too_low - should panic ... ok
+test fastcdc::tests::test_masks ... ok
+test fastcdc::tests::test_maximum_too_high - should panic ... ok
+test fastcdc::tests::test_average_too_high - should panic ... ok
+test fastcdc::tests::test_maximum_too_low - should panic ... ok
+test fastcdc::tests::test_minimum_too_high - should panic ... ok
+test fastcdc::tests::test_minimum_too_low - should panic ... ok
+test fastcdc::tests::test_stream_rejects_minimum_below_range - should panic ... ok
+test fastcdc::tests::test_cut_sekien_16k_chunks ... ok
+test fastcdc::tests::test_cut_sekien_16k_chunks_seed_666 ... ok
+test fastcdc::tests::test_cut_sekien_16k_nc_0 ... ok
+test fastcdc::tests::test_cut_sekien_16k_nc_3 ... ok
+test fastcdc::tests::test_stream_sekien_16k_chunks_seed_666 ... ok
+test fastcdc::tests::test_cut_sekien_32k_chunks ... ok
+test fastcdc::tests::test_cut_sekien_64k_chunks ... ok
+test fastcdc::tests::test_stream_sekien_16k_chunks ... ok
+test fastcdc::tests::test_iter_sekien_16k_chunks ... ok
+test fastcdc::tests::test_stream_matches_in_memory_chunks_and_features ... ok
+test fastcdc::tests::test_collect_raw_features_matches_single_pass ... ok
+test fastcdc::tests::test_stream_features_match_slice_and_two_pass ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running unittests src/lib.rs (target/debug/deps/marline_index-6839d4456107151c)
+
+running 86 tests
+test heuristic_index::tests::clear_removes_all_entries ... ok
+test heuristic_index::tests::get_returns_none_on_empty_index ... ok
+test heuristic_index::heuristics::tests::search_config_default_disables_heuristics ... ok
+test heuristic_index::tests::get_returns_closest_matching_key ... ok
+test heuristic_index::tests::min_jaccard_prunes_weak_candidates ... ok
+test heuristic_index::tests::max_df_skips_frequent_features_but_keeps_exact_match ... ok
+test heuristic_index::tests::fp_metric_filters_keys_at_threshold ... ok
+test heuristic_index::tests::remove_clears_postings_and_metrics ... ok
+test heuristic_index::heuristics::tests::min_overlap_above_one_unreachable ... ok
+test heuristic_index::heuristics::tests::min_overlap_perfect_match ... ok
+test heuristic_index::heuristics::tests::min_overlap_zero_threshold ... ok
+test heuristic_index::tests::rare_first_preserves_exact_scores ... ok
+test heuristic_index::heuristics::tests::min_overlap_half_jaccard_size_six ... ok
+test heuristic_index::tests::concurrent_gets_do_not_deadlock ... ok
+test heuristic_index::tests::record_verified_clears_fp_metric ... ok
+test heuristic_index::tests::repeated_put_same_key_does_not_duplicate_candidates ... ok
+test heuristic_index::tests::supports_u64_features ... ok
+test heuristic_index::tests::test_equal_scores_prefer_first_inserted_key ... ok
+test heuristic_index::tests::test_max_df_uses_full_jaccard_for_candidates ... ok
+test heuristic_index::tests::top_k_self_match_has_perfect_score ... ok
+test heuristic_index::tests::top_k_no_overlap_returns_only_candidates_with_overlap ... ok
+test heuristic_index::tests::top_k_empty_index_returns_empty ... ok
+test index::inverted::tests::remove_deletes_entry ... ok
+test index::inverted::tests::repeated_put_same_key_does_not_duplicate_candidates ... ok
+test index::inverted::tests::supports_u64_features ... ok
+test index::inverted::tests::top_k_empty_index_returns_empty ... ok
+test heuristic_index::tests::top_k_with_zero_k_returns_empty ... ok
+test heuristic_index::tests::top_k_returns_all_when_less_than_k ... ok
+test heuristic_index::tests::top_k_orders_by_similarity ... ok
+test index::inverted::tests::clear_removes_all_entries ... ok
+test index::inverted::tests::get_returns_none_on_empty_index ... ok
+test index::inverted::tests::remove_missing_key_is_noop ... ok
+test index::inverted::tests::top_k_returns_all_when_less_than_k ... ok
+test index::inverted::tests::top_k_with_zero_k_returns_empty ... ok
+test index::inverted::tests::top_k_self_match_has_perfect_score ... ok
+test index::metrics::tests::clear_all_removes_everything ... ok
+test index::metrics::tests::get_nonexistent_metric ... ok
+test index::inverted::tests::top_k_orders_by_similarity ... ok
+test index::metrics::tests::set_overwrites_existing ... ok
+test index::metrics::tests::update_and_clean_removes_entries_matching_cleanup ... ok
+test index::store::index_storage::tests::clear_removes_all_postings ... ok
+test index::store::index_storage::tests::duplicate_entry_key_is_ignored ... ok
+test heuristic_index::tests::test_parallel_false_positive_updates_preserve_count ... ok
+test index::store::index_storage::tests::entry_features_are_used_for_key_only_removal ... ok
+test index::inverted::tests::get_returns_closest_matching_key ... ok
+test index::inverted::tests::top_k_no_overlap_returns_only_candidates_with_overlap ... ok
+test index::store::index_storage::tests::insert_posting_is_idempotent ... ok
+test index::store::index_storage::tests::concurrent_reads_do_not_deadlock ... ok
+test index::store::index_storage::tests::posting_lists_are_independent_by_feature ... ok
+test index::metrics::tests::remove_returns_previous_value ... ok
+test simple_storage::tests::put_ignores_existing_key ... ok
+test simple_storage::tests::remove_deletes_all_entries_for_key ... ok
+test index::store::index_storage::tests::remove_posting_removes_empty_feature_bucket ... ok
+test simple_storage::tests::test_equal_scores_prefer_first_inserted_key ... ok
+test index::metrics::tests::set_and_get_metric ... ok
+test sketch::similarity::tests::jaccard_similarity_half_overlap ... ok
+test sketch::similarity::tests::jaccard_similarity_identical ... ok
+test index::inverted::tests::test_equal_scores_prefer_first_inserted_key ... ok
+test sketch::similarity::tests::jaccard_similarity_no_overlap ... ok
+test sketch::similarity::tests::new_computes_union ... ok
+test sketch::similarity::tests::new_from_two_different_sizes ... ok
+test sketch::similarity::tests::new_from_two_same_sizes ... ok
+test sketch::similarity::tests::new_from_two_rejects_impossible_intersection - should panic ... ok
+test sketch::similarity::tests::new_full_overlap ... ok
+test index::inverted::tests::concurrent_gets_do_not_deadlock ... ok
+test sketch::similarity::tests::new_rejects_intersection_larger_than_size - should panic ... ok
+test sketch::similarity::tests::new_rejects_zero_union - should panic ... ok
+test sketch::similarity::tests::new_zero_intersection ... ok
+test sketch::tests::as_array_returns_sorted ... ok
+test sketch::tests::as_slice_matches_as_array ... ok
+test sketch::tests::contains_absent_value ... ok
+test sketch::tests::contains_present_value ... ok
+test sketch::tests::full_intersection ... ok
+test sketch::tests::intersection_is_commutative ... ok
+test sketch::tests::is_empty_for_non_empty ... ok
+test sketch::tests::iter_returns_all_elements ... ok
+test sketch::tests::len_returns_n ... ok
+test sketch::tests::new_different_permutations_equal ... ok
+test sketch::tests::new_preserves_already_sorted ... ok
+test sketch::tests::new_rejects_empty - should panic ... ok
+test sketch::tests::new_sorts_unsorted_input ... ok
+test sketch::tests::partial_intersection ... ok
+test sketch::tests::self_intersection ... ok
+test sketch::tests::supports_u64_features ... ok
+test sketch::tests::zero_intersection ... ok
+test index::store::index_storage::tests::test_parallel_insert_and_remove_keep_postings_consistent ... ok
+
+test result: ok. 86 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/sketch_semantics.rs (target/debug/deps/sketch_semantics-8575a4c744b8fe6f)
+
+running 5 tests
+test distinct_self_intersection_is_distinct_len ... ok
+test backends_agree_on_duplicated_query_features ... ok
+test exact_duplicate_pair_gets_perfect_score ... ok
+test intersection_counts_distinct_values ... ok
+test num_features_tracks_distinct_count ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/marline_palantir-8e42d5e574ea248c)
+
+running 2 tests
+test sf_generator::tests::test_generate_from_raw_accepts_only_complete_groups ... ok
+test sf_generator::tests::test_generate_from_raw_validates_configured_feature_count ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/palantir_backup_bench.rs (target/debug/deps/palantir_backup_bench-2d01da3584a53a09)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/palantir_metrics.rs (target/debug/deps/palantir_metrics-844953fe3091d614)
+
+running 2 tests
+test tests::test_benchmark_passes_tiers_and_feature_override ... ok
+test tests::test_original_benchmark_configurations_accept_input ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/measurement_hash_probe.rs (target/debug/deps/measurement_hash_probe-3e1c0ee43676dcce)
+
+running 1 test
+test diag_matching_super_features ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/palantir_pipeline_tests.rs (target/debug/deps/palantir_pipeline_tests-aa65e5c144b542f3)
+
+running 3 tests
+test identical_chunks ... ok
+test similar_chunks ... ok
+test encoder_implementations_round_trip ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/tier1_attacks.rs (target/debug/deps/tier1_attacks-b46b39b205dd2b72)
+
+running 6 tests
+test lcm_with_zero_must_be_rejected ... ok
+test sampling_rate_64_must_be_rejected ... ok
+test diag_palantir_sampling_rate_64_behaviour ... ok
+test zero_tier_must_be_rejected ... ok
+test diag_matching_super_features ... ok
+test palantir_hashers_agree_on_identical_input ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/marline_sketcher-ae3c34b73cbb1fc3)
+
+running 16 tests
+test aronovich_hash::test::test_processing_of_p_spectrum ... ok
+test aronovich_hash::test::test_processing_of_pair ... ok
+test speedsketch::tests::class_bit_matches_equal_sketches ... ok
+test speedsketch::tests::sketch_of_empty_and_subword_chunks_is_zero ... ok
+test speedsketch::tests::class_masks_are_unique ... ok
+test speedsketch::tests::sketch_of_word_sized_chunk_is_single_word_contribution ... ok
+test aronovich_hash::test::test_processing_of_p_spectrum_with_two_eq_pairs ... ok
+test speedsketch::tests::class_bit_difference_is_detected ... ok
+test aronovich_hash::test::test_processing_of_p_spectrum_with_one_pair ... ok
+test speedsketch::tests::sketch_is_deterministic ... ok
+test speedsketch::tests::single_byte_change_keeps_shared_class_bits ... ok
+test aronovich_hash::test::test_pairs_vec_for_eq_chunks ... ok
+test speedsketch::tests::sketch_of_identical_bytes_collapses_to_one_class ... ok
+test aronovich_hash::test::test_c_f_spectrum_for_eq_chunks ... ok
+test aronovich_hash::test::test_c_f_hash_for_different_1_byte ... ok
+test aronovich_hash::test::test_hash_for_eq_chunks ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/tier1_attacks.rs (target/debug/deps/tier1_attacks-605f2087af57d548)
+
+running 6 tests
+test aronovich_empty_chunk_must_not_panic ... ok
+test odess_hash_default_has_fixed_length ... ok
+test odess_hash_default_next_and_last_must_not_panic ... ok
+test diag_odess_sampling_rate_64_behaviour ... ok
+test next_hash_preserves_vector_length ... ok
+test odess_hashers_agree_on_identical_input ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests marline_cdc
+
+running 2 tests
+test marline_cdc/src/fastcdc.rs - fastcdc::StreamCDC (line 725) - compile ... ok
+test marline_cdc/src/fastcdc.rs - fastcdc::FastCDC (line 510) - compile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+   Doc-tests marline_index
+
+running 1 test
+test marline_index/src/lib.rs - (line 19) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+   Doc-tests marline_palantir
+
+running 1 test
+test marline_palantir/src/lib.rs - (line 37) ... ignored
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests marline_sketcher
+
+running 1 test
+test marline_sketcher/src/odess_hasher.rs - odess_hasher::IndexType::SuperFeatured (line 77) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+all doctests ran in 0.23s; merged doctests compilation took 0.23s

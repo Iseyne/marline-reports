@@ -1,0 +1,145 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /tmp/marline-measurements.TuyoqQ/e2e/marline/Cargo.toml
+workspace: /tmp/marline-measurements.TuyoqQ/e2e/Cargo.toml
+   Compiling libc v0.2.191
+   Compiling unicode-ident v1.0.27
+   Compiling zerocopy v0.8.63
+   Compiling find-msvc-tools v0.1.15
+   Compiling serde_core v1.0.229
+   Compiling either v1.19.0
+   Compiling memchr v2.8.3
+   Compiling serde v1.0.229
+   Compiling zstd-safe v7.4.0
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling plotters-backend v0.3.7
+   Compiling regex-syntax v0.8.11
+   Compiling log v0.4.35
+   Compiling marline_metrics v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_metrics)
+   Compiling ciborium-io v0.2.2
+   Compiling same-file v1.0.6
+   Compiling cast v0.3.0
+   Compiling anes v0.1.6
+   Compiling oorandom v11.1.5
+   Compiling proc-macro2 v1.0.107
+   Compiling once_cell v1.21.4
+   Compiling walkdir v2.5.0
+   Compiling plotters-svg v0.3.7
+   Compiling rayon v1.12.0
+   Compiling itertools v0.10.5
+   Compiling plotters v0.3.7
+   Compiling quote v1.0.47
+   Compiling csv-core v0.1.13
+   Compiling syn v2.0.119
+   Compiling syn v3.0.9
+   Compiling regex-automata v0.4.18
+   Compiling jobserver v0.1.35
+   Compiling getrandom v0.2.17
+   Compiling rand v0.4.6
+   Compiling getrandom v0.4.3
+   Compiling is-terminal v0.4.17
+   Compiling rand v0.10.3
+   Compiling rand_core v0.6.4
+   Compiling cc v1.11.0
+   Compiling xoroshiro128 v0.3.0
+   Compiling fasthash v0.4.0
+   Compiling csv v1.4.0
+   Compiling criterion-plot v0.5.0
+   Compiling zstd-sys v2.1.2+zstd.1.5.7
+   Compiling blake3 v1.8.7
+   Compiling regex v1.13.1
+   Compiling zerocopy-derive v0.8.63
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling clap_derive v4.6.7
+   Compiling thiserror v2.0.21
+   Compiling marline_index v0.1.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_index)
+   Compiling clap v4.6.7
+   Compiling marline_cli v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_cli)
+   Compiling zstd v0.13.4
+   Compiling tinytemplate v1.2.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling half v2.7.1
+   Compiling ciborium-ll v0.2.2
+   Compiling rand_chacha v0.3.1
+   Compiling ciborium v0.2.2
+   Compiling rand v0.8.8
+   Compiling criterion v0.5.1
+   Compiling rand_distr v0.4.3
+   Compiling cdc-chunkers v0.1.3
+   Compiling chunkfs v0.1.4 (https://github.com/Piletskii-Oleg/chunkfs.git#51956588)
+   Compiling marline_delta v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_delta)
+   Compiling marline_sketcher v0.1.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_sketcher)
+   Compiling marline_scrub v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_scrub)
+   Compiling marline_palantir v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline_palantir)
+   Compiling marline v0.0.0 (/tmp/marline-measurements.TuyoqQ/e2e/marline)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 13.22s
+     Running tests/e2e_palantir.rs (target/debug/deps/e2e_palantir-a9125498eaec9938)
+
+running 7 tests
+test common::tests::corpus_differs_by_seed ... ok
+test common::tests::corpus_has_all_classes ... ok
+test common::tests::corpus_is_deterministic ... ok
+test common::tests::mutate_keeps_length_bounded ... ok
+test mixed_corpus_roundtrips_end_to_end ... ==== Palantir — mixed corpus round-trip ====
+  docs                   20
+  total bytes            4 726 506
+  deltas stored          12
+  palantir.scrub_total   avg 40.045 ms (20 samples)
+--------------------
+ok
+test similar_group_stores_versions_as_recoverable_deltas ... ==== Palantir — similar group deltas ====
+  base bytes             262 144
+  versions               3
+  original bytes         788 172
+  deltas stored          3
+  decoded OK             3
+  delta bytes            15 437
+  saving                 98.0%
+  palantir.scrub_total   avg 38.941 ms (4 samples)
+--------------------
+ok
+test unrelated_documents_are_stored_raw_and_roundtrip ... ==== Palantir — unrelated documents ====
+  docs                   4
+  stored raw bytes       524 294
+  deltas                 0
+  palantir.scrub_total   avg 53.458 ms (4 samples)
+--------------------
+ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+
+     Running tests/e2e_sbc.rs (target/debug/deps/e2e_sbc-9422fae9404fbcc4)
+
+running 6 tests
+test common::tests::corpus_differs_by_seed ... ok
+test common::tests::corpus_has_all_classes ... ok
+test common::tests::corpus_is_deterministic ... ok
+test common::tests::mutate_keeps_length_bounded ... ok
+test edge_case_documents_roundtrip ... ==== SBC — edge-case round-trip ====
+  bytes                  114 690
+  scrub processed        0
+  scrub left             114 690
+  sbc.hashing            8.324 ms
+  sbc.clustering         0.024 ms
+  sbc.encoding           67.872 ms
+  sbc.scrub_total        76.232 ms
+--------------------
+ok
+test full_corpus_survives_scrub_roundtrip ... ==== SBC — full corpus round-trip ====
+  docs                   25
+  total bytes            4 841 196
+  cdc ratio              1.955
+  sbc ratio              2.234
+  scrub processed        979 898
+  scrub left             1 186 690
+  clusters               37
+  sbc.hashing            114.017 ms
+  sbc.clustering         0.102 ms
+  sbc.encoding           901.205 ms
+  sbc.scrub_total        1015.336 ms
+--------------------
+ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.76s
+
