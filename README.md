@@ -1,24 +1,27 @@
 # MarLine Reports
 
-Материалы по проекту MarLine: отчёты, презентации, результаты измерений.
+Материалы учебной практики «Предрелизная подготовка в системе MarLine».
+Автор — Андрей Овечкин.
 
-**Тема:** Предрелизная подготовка в системе MarLine  
-**Автор:** Andrey Ovechkin  
-**Кодовая база:** [Iseyne/marline](https://github.com/Iseyne/marline)
+## Материалы для защиты
 
-## Структура
+- [Краткий отчёт](reports/marline-release-readiness/report/report.pdf) и [инструкция по сборке](reports/marline-release-readiness/README.md)
+- [Презентация](presentations/defense/presentation.pdf)
 
-| Папка | Содержание |
+## Ход работы
+
+| Материалы | Содержание |
 |---|---|
-| `reports/` | Отчёты |
-| `presentations/` | Презентации к защите |
-| `measurements/` | Результаты измерений |
-| `notes/` | Рабочие заметки |
+| [Отчёты](reports/README.md) | Аннотация, литературный обзор, промежуточные результаты и отчёт |
+| [Презентации](presentations/README.md) | Слайды защиты |
+| [Измерения](measurements/README.md) | Результаты до и после исправлений и исходные логи |
 
-## Статус
+Изменения в коде представлены в [PR #21 с интеграционными тестами](https://github.com/SBC-avangard/marline/pull/21),
+[PR #24 с документацией](https://github.com/SBC-avangard/marline/pull/24)
+и [PR #26 с исправлениями](https://github.com/SBC-avangard/marline/pull/26).
 
-Работа в процессе. Репозиторий создан, материалы добавляются по мере готовности.
 
 ## Лицензия
 
-MIT — см. [LICENSE](LICENSE).
+Материалы репозитория распространяются по [MIT](LICENSE).
+Лицензии шаблонов указаны в их исходниках или в соседних файлах.

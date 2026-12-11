@@ -1,0 +1,36 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/ovechkinandrey/andrey/Study/Rust/marline/marline/Cargo.toml
+workspace: /home/ovechkinandrey/andrey/Study/Rust/marline/Cargo.toml
+   Compiling marline_index v0.1.0 (/home/ovechkinandrey/andrey/Study/Rust/marline/marline_index)
+   Compiling marline_metrics v0.0.0 (/home/ovechkinandrey/andrey/Study/Rust/marline/marline_metrics)
+   Compiling criterion v0.5.1
+   Compiling marline_sketcher v0.1.0 (/home/ovechkinandrey/andrey/Study/Rust/marline/marline_sketcher)
+   Compiling marline_scrub v0.0.0 (/home/ovechkinandrey/andrey/Study/Rust/marline/marline_scrub)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.39s
+   Doc-tests marline_index
+
+running 1 test
+test marline_index/src/lib.rs - (line 30) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+   Doc-tests marline_metrics
+
+running 3 tests
+test marline_metrics/src/lib.rs - (line 67) ... ok
+test marline_metrics/src/lib.rs - (line 92) ... ok
+test marline_metrics/src/lib.rs - (line 141) ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+   Doc-tests marline_scrub
+
+running 5 tests
+test marline_scrub/src/clusterer/graph_clusterer.rs - clusterer::graph_clusterer::GraphClusterer (line 52) ... ok
+test marline_scrub/src/clusterer/eq_clusterer.rs - clusterer::eq_clusterer::EqClusterer (line 28) ... ok
+test marline_scrub/src/lib.rs - SBCMap (line 75) ... ok
+test marline_scrub/src/lib.rs - (line 41) ... ok
+test marline_scrub/src/sbc_scrubber.rs - sbc_scrubber::SBCScrubber (line 204) ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s
+
