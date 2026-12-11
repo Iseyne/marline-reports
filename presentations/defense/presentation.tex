@@ -25,24 +25,98 @@
 \end{frame}
 }
 
+
 \begin{frame}{Введение}
-% Кратко описать проект и мотивацию работы.
+  \textbf{MarLine}~--- библиотека на Rust для дедупликации с поиском похожих блоков.
+  \vspace{0.6em}
+  \begin{center}
+  \begin{tikzpicture}[
+    every node/.style={draw, rounded corners=2pt, align=center, minimum height=9mm,
+                       inner xsep=7pt, font=\small}, node distance=6mm]
+    \node (data) {Версии\\файлов};
+    \node[right=of data] (cdc) {Разбиение\\на блоки};
+    \node[right=of cdc] (exact) {Точная\\дедупликация};
+    \node[right=of exact] (similar) {Поиск сходства\\и дельта-сжатие};
+    \draw[->] (data) -- (cdc);
+    \draw[->] (cdc) -- (exact);
+    \draw[->] (exact) -- (similar);
+  \end{tikzpicture}
+  \end{center}
+  \begin{itemize}
+    \item Повторяющиеся блоки хранятся один раз.
+    \item Для похожих блоков можно хранить разницу относительно базы.
+  \end{itemize}
+  \vfill
+  \textbf{Перед выпуском} нужно проверить, что после обработки восстанавливаются исходные байты.
 \end{frame}
 
 \begin{frame}{Постановка задачи}
-% Сформулировать цель и задачи.
+  \textbf{Цель}~--- подготовить MarLine к выпуску с автоматическими проверками.
+  \vspace{0.5em}
+  \begin{enumerate}
+    \item Подготовить воспроизводимый корпус тестовых данных.
+    \item Проверить запись, обработку и чтение в двух конвейерах.
+    \item Воспроизвести ошибки, исправить их и добавить регрессионные тесты.
+    \item Обновить документацию и автоматизировать проверку примеров.
+  \end{enumerate}
 \end{frame}
 
 \begin{frame}{Обзор}
-% Выделить подходы, важные для работы.
+  \begin{description}
+    \item[FastCDC] Выбирает границы блоков по содержимому. После локального
+      изменения границы могут снова совпасть на неизменившихся участках.
+    \item[Odess] Строит признаки сходства по выборке хешей блока, зависящей
+      от содержимого.
+    \item[Palantir] Объединяет признаки в группы разного размера.
+      При поиске базы переходит от строгих совпадений к менее строгим.
+  \end{description}
+  \vfill
+  {\scriptsize
+    \href{https://www.usenix.org/conference/atc16/technical-sessions/presentation/xia}{Xia и др., ATC 2016}
+    \enspace\textbar\enspace
+    \href{https://doi.org/10.1109/ICDE51399.2021.00048}{Zou и др., ICDE 2021}
+    \enspace\textbar\enspace
+    \href{https://doi.org/10.1145/3620665.3640353}{Huang и др., ASPLOS 2024}}
 \end{frame}
 
 \begin{frame}{Предлагаемое решение}
-% Показать основные части решения и способы проверки.
+  \begin{block}{Корпус и интеграционные тесты}
+    Фиксированный seed SplitMix64. Похожие версии, несвязанные документы
+    и граничные размеры. Сравнение исходных и восстановленных байтов,
+    проверка дедупликации и создания дельт.
+  \end{block}
+  \begin{block}{Исправления и регрессии}
+    Воспроизводимые коэффициенты хешеров, проверка входов CDC
+    и генератора признаков, оценка похожести по полным наборам
+    признаков и согласованные обновления индекса.
+  \end{block}
+  \begin{block}{Документация}
+    Команды сборки и тестирования, быстрый старт, руководство по
+    метрикам. Примеры README запускаются как doctest.
+  \end{block}
 \end{frame}
 
 \begin{frame}{Результаты, выносимые на защиту}
-% Перечислить подтверждённые результаты работы.
+  \begin{itemize}
+    \item \textbf{5 интеграционных сценариев.} Проверено побайтовое восстановление.
+      В прогонах с метриками и без них прошли по 13 тестов.
+    \item \textbf{Исправления проверены.} Для двух хешеров Palantir на одном блоке
+      совпадение суперпризнаков выросло с 0 из 13 до 13 из 13.
+      В полном прогоне прошли 338 тестов.
+    \item \textbf{Бенчмарк Palantir.} На выборке из 72 файлов время
+      чтения и обработки составило $0{,}74 \pm 0{,}09$~с
+      (среднее и СКО по трём прогонам debug).
+    \item \textbf{Документация обновлена.} Прошли 9 документационных тестов.
+  \end{itemize}
+  \vfill
+  {\small PR 21 открыт для ревью. PR 24 и PR 26 оформлены как черновики.\par}
+  \vspace{0.45em}
+  {\scriptsize
+    \href{https://github.com/SBC-avangard/marline/pull/21}{PR 21. Тесты}
+    \enspace\textbar\enspace
+    \href{https://github.com/SBC-avangard/marline/pull/26}{PR 26. Исправления}
+    \enspace\textbar\enspace
+    \href{https://github.com/SBC-avangard/marline/pull/24}{PR 24. Документация}}
 \end{frame}
 
 \end{document}
