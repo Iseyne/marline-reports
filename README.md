@@ -18,7 +18,7 @@
 
 Изменения в коде представлены в [PR #21 с интеграционными тестами](https://github.com/SBC-avangard/marline/pull/21),
 [PR #24 с документацией](https://github.com/SBC-avangard/marline/pull/24)
-и [PR #26 с исправлениями](https://github.com/SBC-avangard/marline/pull/26).
+и [PR #29 с исправлениями](https://github.com/SBC-avangard/marline/pull/29).
 
 
 ## Лицензия
